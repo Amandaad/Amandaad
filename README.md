@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./robo-github.png" alt="Amanda - Desenvolvedora de Software" width="100%">
+  <img src="./robo-github.png..png" alt="Amanda - Desenvolvedora de Software" width="100%">
 </div>
 
 ### Desenvolvedora de Software Júnior
