@@ -1,8 +1,6 @@
 <div align="center">
-
-<img src="./robo-github.png." width="100%" alt="Amanda - Desenvolvedora de Software">
-
-# 👩‍💻 Amanda Simplício da Silva
+  <img src="./robo-github.png" alt="Amanda - Desenvolvedora de Software" width="100%">
+</div>
 
 ### Desenvolvedora de Software Júnior
 Backend • Full Stack
